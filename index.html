@@ -385,7 +385,9 @@ footer a:hover{color:var(--gold)}
 .pkg .pdfs i{color:#c0392b;margin-right:4px}
 .pkg .facts .st{background:rgba(37,211,102,.1);border-color:rgba(37,211,102,.3);color:#15803d}
 .pkg .facts .st.tbc{background:rgba(212,175,55,.14);border-color:rgba(212,175,55,.4);color:var(--gold-d)}
-.qinc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.qinc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:16px -140px 0}
+@media(max-width:1100px){.qinc{margin:16px 0 0}}
+#dates .dt-foot{margin-top:18px}
 .qinc span{font-size:12.5px;font-weight:600;padding:5px 12px;border-radius:9999px;background:#fff;border:1px solid var(--line);color:var(--ink-2)}
 .qinc i{color:#15803d;margin-right:6px}
 .dcards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
@@ -413,6 +415,58 @@ footer a:hover{color:var(--gold)}
 .contact-cards button b{display:block;font-size:15px}
 .contact-cards button small{color:rgba(255,255,255,.7);font-size:13px}
 @media(max-width:640px){.dcards{grid-template-columns:1fr}.dcard dl{grid-template-columns:1fr 1fr}.qform{padding:22px 18px}.qform .row2{grid-template-columns:1fr;gap:0}.wa-float{display:none!important}.hero .route-note{margin:16px 0}}
+
+.pkg .ph .stat{position:absolute;top:12px;right:12px}
+.stat{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:9999px;white-space:nowrap}
+.stat::before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor}
+.stat.open{background:#ecfdf3;color:#15803d}
+.stat.tbc{background:#fef7e0;color:#a16207}
+.pkg .bd{padding:16px 18px 18px;gap:0}
+.pkg .from{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-d)}
+.pkg .from i{margin-right:6px}
+.pkg h3{font-size:21px;margin:4px 0 12px}
+.seg{display:flex;background:var(--bg-gray);border:1px solid var(--line);border-radius:9999px;padding:3px;gap:3px}
+.seg button,.seg span{flex:1;border:0;background:none;border-radius:9999px;padding:7px 10px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;text-align:center;transition:.2s}
+.seg .on{background:var(--navy);color:#fff;box-shadow:0 2px 8px rgba(44,62,80,.25)}
+.seg.one span{cursor:default}
+.pkg .vnote{font-size:12.5px;color:var(--muted);margin:8px 0 12px;min-height:19px}
+.pkg .hl{display:grid;gap:9px;margin-bottom:16px;flex:1;align-content:start}
+.pkg .hl li{display:flex;gap:10px;font-size:13.5px;color:var(--ink-2);line-height:1.4}
+.pkg .hl i{color:var(--gold-d);width:16px;text-align:center;margin-top:2px;flex-shrink:0}
+.pkg .foot{border-top:1px dashed var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}
+.pq{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px}
+.pq span{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pq b{font-family:'Playfair Display',serif;font-size:19px;color:var(--navy)}
+.pq small{flex-basis:100%;font-size:12px;color:var(--muted);line-height:1.4;min-height:34px}
+.pkg .foot .btn-wa{justify-content:center;padding:12px 14px;font-size:14px}
+.pkg .sec{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pkg .sec .btn{justify-content:center;padding:9px 10px;font-size:13px;gap:7px}
+.pkg .sec .fa-file-pdf{color:#c0392b}
+.mp-l{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--navy);margin:0 0 12px}
+.mp-l span{width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--navy);display:inline-flex;align-items:center;justify-content:center;font-size:13px}
+.mpick{margin-bottom:26px}
+.mp-opts{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.mp-opts button{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;font-size:16px;font-weight:700;color:var(--navy);cursor:pointer;transition:.2s;font-family:'Playfair Display',serif}
+.mp-opts button small{display:block;font-family:'Poppins',sans-serif;font-size:11.5px;font-weight:500;color:var(--muted);margin-top:3px}
+.mp-opts button small i{color:var(--gold-d);margin-right:3px}
+.mp-opts button:hover{border-color:var(--gold)}
+.mp-opts button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.mp-opts button.on small{color:rgba(255,255,255,.8)}
+.mp-opts button.on small i{color:var(--gold)}
+.dcols{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.dcol{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px;transition:.2s}
+.dcol.on{outline:3px solid var(--gold);outline-offset:2px}
+.dcol .dh{display:flex;gap:12px;align-items:center}
+.dcol .dh>i{width:40px;height:40px;border-radius:12px;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.dcol h3{font-size:17px;margin:0}
+.dcol .dh small{font-size:12.5px;color:var(--muted)}
+.dcol .stat{align-self:flex-start}
+.drow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;background:var(--bg-gray);border-radius:12px}
+.drow b{display:block;color:var(--navy);font-size:14.5px}
+.drow small{display:block;font-size:12px;color:var(--muted);line-height:1.35;white-space:nowrap}
+.drow .btn{padding:8px 14px;font-size:12.5px;gap:6px;box-shadow:none}
+@media(max-width:1024px){.dcols{grid-template-columns:repeat(2,1fr)}.mp-opts{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.pkg .ph{aspect-ratio:16/9}.dcols{grid-template-columns:1fr}.mp-opts{grid-template-columns:repeat(3,1fr);gap:8px}.mp-opts button{padding:10px 4px;font-size:15px}.mp-opts button small{font-size:10.5px}}
 </style>
 </head>
 <body>
@@ -479,47 +533,63 @@ footer a:hover{color:var(--gold)}
 
     <div class="pkgs">
       <div class="pkg" data-pkg="tat">
-        <div class="ph"><img src="images/web/pkg-overland.webp" alt="Road through the Himalayan valley towards the Tibet border" loading="lazy"><span class="typ"><i class="fas fa-bus"></i>Overland</span></div>
+        <div class="ph"><img src="images/web/pkg-overland.webp" alt="Road through the Himalayan valley towards the Tibet border" loading="lazy"><span class="typ"><i class="fas fa-bus"></i>Overland</span><span class="stat tbc">Border TBC</span></div>
         <div class="bd">
-          <h3>Overland via Tatopani (16 Days) Ex. Kathmandu</h3>
-          <div class="facts"><span><i class="far fa-clock"></i>16 Days</span><span class="st tbc"><i class="fas fa-flag"></i>Enquiries open · border TBC</span></div>
-          <p class="route">By road from Kathmandu via the planned Tatopani – Zhangmu crossing, with full rest days in Nyalam and Saga, Mansarovar rituals and the 3-day Parikrama.</p>
-          <div class="pr"><small>per person · twin sharing</small><b>On request</b><span class="fee">Itemized quote for your passport &amp; month · + China visa fee for non-Indian passports (USD 260; US / Canada USD 360)</span></div>
-          <div class="acts"><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2016-day%20Overland%20via%20Tatopani%20tour%20from%20Kathmandu.%20My%20passport%20country%3A%20___%20%C2%B7%20Preferred%20month%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a><a class="btn btn-line" href="#itinerary" data-tour="tat"><i class="fas fa-list-ol"></i> View itinerary</a></div>
-          <p class="pdfs"><i class="fas fa-file-pdf"></i>PDF itinerary: <a href="pdf/kailash-16-days-overland-via-tatopani-2027.pdf" download>16-day</a></p>
+          <span class="from"><i class="fas fa-map-marker-alt"></i>From Kathmandu</span>
+          <h3>Overland via Tatopani</h3>
+          <div class="seg one"><span class="on">16 days</span></div>
+          <p class="vnote">Two full rest days for gradual acclimatisation</p>
+          <ul class="hl"><li><i class="fas fa-road"></i>By road across the Tatopani – Zhangmu border</li><li><i class="fas fa-bed"></i>Rest days in Nyalam &amp; Saga</li><li><i class="fas fa-om"></i>Mansarovar rituals + 3-day Parikrama</li></ul>
+          <div class="foot">
+            <div class="pq"><span>Price</span><b>Itemized quote</b><small>Per person, twin sharing · + China visa for non-Indian passports</small></div>
+            <a class="btn btn-wa wa-link" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2016-day%20Overland%20tour%20via%20Tatopani%20from%20Kathmandu.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a>
+            <div class="sec"><a class="btn btn-line itin-link" href="#itinerary" data-itin="tat"><i class="fas fa-list-ol"></i> Itinerary</a><a class="btn btn-line pdf-link" href="pdf/kailash-16-days-overland-via-tatopani-2027.pdf" download><i class="fas fa-file-pdf"></i> PDF</a></div>
+          </div>
         </div>
       </div>
       <div class="pkg" data-pkg="heli">
-        <div class="ph"><img src="images/web/pkg-helicopter.webp" alt="Mount Kailash rising above clouds" loading="lazy"><span class="typ"><i class="fas fa-helicopter"></i>Helicopter</span></div>
+        <div class="ph"><img src="images/web/pkg-helicopter.webp" alt="Mount Kailash rising above clouds" loading="lazy"><span class="typ"><i class="fas fa-helicopter"></i>Helicopter</span><span class="stat open">Enquiries open</span></div>
         <div class="bd">
-          <h3>Helicopter (10 or 14 Days) Ex. Lucknow</h3>
-          <div class="facts"><span><i class="far fa-clock"></i>10 / 14 Days</span><span class="st"><i class="fas fa-check"></i>Enquiries open</span></div>
-          <p class="route">Road from Lucknow to Nepalgunj, a flight to Simikot, then a helicopter to the Hilsa border. Less road travel — the high-altitude Parikrama is the same on every route.</p>
-          <div class="pr"><small>per person · twin sharing</small><b>On request</b><span class="fee">Itemized quote for your passport &amp; month · + visa fee where applicable</span></div>
-          <div class="acts"><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%20Kailash%20Helicopter%20tour%20from%20Lucknow%20%2810%20or%2014%20days%29.%20My%20passport%20country%3A%20___%20%C2%B7%20Preferred%20month%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a><a class="btn btn-line" href="#itinerary" data-tour="heli"><i class="fas fa-list-ol"></i> View itinerary</a></div>
-          <p class="pdfs"><i class="fas fa-file-pdf"></i>PDF itinerary: <a href="pdf/kailash-10-days-helicopter-from-lucknow-2027.pdf" download>10-day</a> · <a href="pdf/kailash-14-days-helicopter-from-lucknow-2027.pdf" download>14-day</a></p>
+          <span class="from"><i class="fas fa-map-marker-alt"></i>From Lucknow</span>
+          <h3>Helicopter Yatra</h3>
+          <div class="seg" role="group" aria-label="Choose tour length"><button type="button" class="on" data-v="heli10">10 days</button><button type="button" class="" data-v="heli14">14 days</button></div>
+          <p class="vnote">Quickest plan · 9 nights</p>
+          <ul class="hl"><li><i class="fas fa-plane"></i>Road to Nepalgunj, flight to Simikot</li><li><i class="fas fa-helicopter"></i>Helicopter Simikot → Hilsa border</li><li><i class="fas fa-mountain"></i>Less road travel · same Parikrama</li></ul>
+          <div class="foot">
+            <div class="pq"><span>Price</span><b>Itemized quote</b><small>Per person, twin sharing · + visa fee where applicable</small></div>
+            <a class="btn btn-wa wa-link" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2010-day%20Helicopter%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a>
+            <div class="sec"><a class="btn btn-line itin-link" href="#itinerary" data-itin="heli10"><i class="fas fa-list-ol"></i> Itinerary</a><a class="btn btn-line pdf-link" href="pdf/kailash-10-days-helicopter-from-lucknow-2027.pdf" download><i class="fas fa-file-pdf"></i> PDF</a></div>
+          </div>
         </div>
       </div>
       <div class="pkg" data-pkg="jeep">
-        <div class="ph"><img src="images/web/group-kerung.webp" alt="Pilgrim group with their vehicle in Tibet" loading="lazy"><span class="typ"><i class="fas fa-car-side"></i>4WD Jeep</span></div>
+        <div class="ph"><img src="images/web/group-kerung.webp" alt="Pilgrim group with their vehicle in Tibet" loading="lazy"><span class="typ"><i class="fas fa-car-side"></i>4WD Jeep</span><span class="stat open">Enquiries open</span></div>
         <div class="bd">
-          <h3>4WD Jeep (10 or 14 Days) Ex. Lucknow</h3>
-          <div class="facts"><span><i class="far fa-clock"></i>10 / 14 Days</span><span class="st"><i class="fas fa-check"></i>Enquiries open</span></div>
-          <p class="route">Road from Lucknow to Nepalgunj and a flight to Simikot; only the Simikot → Hilsa leg is by 4WD jeep (about 92 km, 5–6 hrs over Nara Pass). Weather delays can add days — your quote explains the backup plan.</p>
-          <div class="pr"><small>per person · twin sharing</small><b>On request</b><span class="fee">Itemized quote for your passport &amp; month · + visa fee where applicable</span></div>
-          <div class="acts"><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%20Kailash%204WD%20Jeep%20tour%20from%20Lucknow%20%2810%20or%2014%20days%29.%20My%20passport%20country%3A%20___%20%C2%B7%20Preferred%20month%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a><a class="btn btn-line" href="#itinerary" data-tour="jeep"><i class="fas fa-list-ol"></i> View itinerary</a></div>
-          <p class="pdfs"><i class="fas fa-file-pdf"></i>PDF itinerary: <a href="pdf/kailash-10-days-jeep-from-lucknow-2027.pdf" download>10-day</a> · <a href="pdf/kailash-14-days-jeep-from-lucknow-2027.pdf" download>14-day</a></p>
+          <span class="from"><i class="fas fa-map-marker-alt"></i>From Lucknow</span>
+          <h3>4WD Jeep Yatra</h3>
+          <div class="seg" role="group" aria-label="Choose tour length"><button type="button" class="on" data-v="jeep10">10 days</button><button type="button" class="" data-v="jeep14">14 days</button></div>
+          <p class="vnote">Quickest plan · 9 nights</p>
+          <ul class="hl"><li><i class="fas fa-plane"></i>Road to Nepalgunj, flight to Simikot</li><li><i class="fas fa-car-side"></i>4WD jeep Simikot → Hilsa (≈92 km)</li><li><i class="fas fa-cloud-sun-rain"></i>Weather backup plan in your quote</li></ul>
+          <div class="foot">
+            <div class="pq"><span>Price</span><b>Itemized quote</b><small>Per person, twin sharing · + visa fee where applicable</small></div>
+            <a class="btn btn-wa wa-link" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2010-day%204WD%20Jeep%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a>
+            <div class="sec"><a class="btn btn-line itin-link" href="#itinerary" data-itin="jeep10"><i class="fas fa-list-ol"></i> Itinerary</a><a class="btn btn-line pdf-link" href="pdf/kailash-10-days-jeep-from-lucknow-2027.pdf" download><i class="fas fa-file-pdf"></i> PDF</a></div>
+          </div>
         </div>
       </div>
       <div class="pkg" data-pkg="lhasa">
-        <div class="ph"><img src="images/web/pkg-lhasa.webp" alt="Row of white Tibetan chortens on the plateau" loading="lazy"><span class="typ"><i class="fas fa-gopuram"></i>Via Lhasa</span></div>
+        <div class="ph"><img src="images/web/pkg-lhasa.webp" alt="Row of white Tibetan chortens on the plateau" loading="lazy"><span class="typ"><i class="fas fa-gopuram"></i>Via Lhasa</span><span class="stat open">Enquiries open</span></div>
         <div class="bd">
-          <h3>Kailash via Lhasa (12 or 13 Days)</h3>
-          <div class="facts"><span><i class="far fa-clock"></i>12 / 13 Days</span><span class="st"><i class="fas fa-check"></i>Enquiries open</span></div>
-          <p class="route">Start in Lhasa with the Potala Palace and Jokhang, then drive via Shigatse and Saga to Mansarovar and the Parikrama. The 13-day plan adds North Everest Base Camp.</p>
-          <div class="pr"><small>per person · twin sharing</small><b>On request</b><span class="fee">Itemized quote for your passport &amp; month · + Chinese visa, applied in your own country</span></div>
-          <div class="acts"><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%20Kailash%20tour%20via%20Lhasa%20%2812%20or%2013%20days%29.%20My%20passport%20country%3A%20___%20%C2%B7%20Preferred%20month%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a><a class="btn btn-line" href="#itinerary" data-tour="lhasa"><i class="fas fa-list-ol"></i> View itinerary</a></div>
-          <p class="pdfs"><i class="fas fa-file-pdf"></i>PDF itinerary: <a href="pdf/kailash-12-days-via-lhasa-2027.pdf" download>12-day</a> · <a href="pdf/kailash-13-days-via-lhasa-everest-base-camp-2027.pdf" download>13-day + Everest BC</a></p>
+          <span class="from"><i class="fas fa-map-marker-alt"></i>From Lhasa</span>
+          <h3>Kailash via Lhasa</h3>
+          <div class="seg" role="group" aria-label="Choose tour length"><button type="button" class="on" data-v="lhasa12">12 days</button><button type="button" class="" data-v="lhasa13">13 days</button></div>
+          <p class="vnote">Direct via Shigatse and Saga</p>
+          <ul class="hl"><li><i class="fas fa-landmark"></i>Potala Palace &amp; Jokhang in Lhasa</li><li><i class="fas fa-road"></i>Drive via Shigatse &amp; Saga</li><li><i class="fas fa-mountain"></i>13-day option: North Everest BC</li></ul>
+          <div class="foot">
+            <div class="pq"><span>Price</span><b>Itemized quote</b><small>Per person, twin sharing · + Chinese visa, applied in your own country</small></div>
+            <a class="btn btn-wa wa-link" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2012-day%20tour%20via%20Lhasa.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a>
+            <div class="sec"><a class="btn btn-line itin-link" href="#itinerary" data-itin="lhasa12"><i class="fas fa-list-ol"></i> Itinerary</a><a class="btn btn-line pdf-link" href="pdf/kailash-12-days-via-lhasa-2027.pdf" download><i class="fas fa-file-pdf"></i> PDF</a></div>
+          </div>
         </div>
       </div>
     </div>
@@ -552,22 +622,15 @@ footer a:hover{color:var(--gold)}
       <div class="qinc"><span><i class="fas fa-check"></i>Dates for your month</span><span><i class="fas fa-check"></i>Passport &amp; visa requirements</span><span><i class="fas fa-check"></i>Itemized price &amp; extras</span><span><i class="fas fa-check"></i>Deposit &amp; cancellation terms</span></div>
     </div>
 
-    <div class="pills" id="dtPills" role="tablist">
-      <button class="pill on" data-f="tat">Overland via Tatopani · 16 Days</button>
-      <button class="pill" data-f="heli">Helicopter · 10 / 14 Days</button>
-      <button class="pill" data-f="jeep">4WD Jeep · 10 / 14 Days</button>
-      <button class="pill" data-f="lhasa">Via Lhasa · 12 / 13 Days</button>
+    <div class="mpick"><b class="mp-l"><span>1</span>Choose your month</b><div class="mp-opts" id="monthPick" role="group" aria-label="Preferred month"><button type="button" class="on" data-m="">Flexible<small>Any date</small></button><button type="button" class="" data-m="May 2027" data-fm="20 May">May<small><i class="fas fa-moon"></i> Full moon 20 May</small></button><button type="button" class="" data-m="June 2027" data-fm="19 Jun">Jun<small><i class="fas fa-moon"></i> Full moon 19 Jun</small></button><button type="button" class="" data-m="July 2027" data-fm="18 Jul">Jul<small><i class="fas fa-moon"></i> Full moon 18 Jul</small></button><button type="button" class="" data-m="August 2027" data-fm="17 Aug">Aug<small><i class="fas fa-moon"></i> Full moon 17 Aug</small></button><button type="button" class="" data-m="September 2027" data-fm="16 Sep">Sep<small><i class="fas fa-moon"></i> Full moon 16 Sep</small></button></div></div>
+    <b class="mp-l"><span>2</span>Ask for dates on your route</b>
+    <div class="dcols">
+      <div class="dcol" data-t="tat"><div class="dh"><i class="fas fa-bus"></i><div><h3>Overland via Tatopani</h3><small>Starts in Kathmandu</small></div></div><span class="stat tbc">Border TBC</span><div class="drow"><div><b>16 days</b><small>2 rest days</small></div><a class="btn btn-wa dwa" data-k="tat" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2016-day%20Overland%20tour%20via%20Tatopani%20from%20Kathmandu.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Ask dates</a></div></div>
+      <div class="dcol" data-t="heli"><div class="dh"><i class="fas fa-helicopter"></i><div><h3>Helicopter Yatra</h3><small>Starts with Lucknow pickup</small></div></div><span class="stat open">Enquiries open</span><div class="drow"><div><b>10 days</b><small>Quickest plan</small></div><a class="btn btn-wa dwa" data-k="heli10" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2010-day%20Helicopter%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Ask dates</a></div><div class="drow"><div><b>14 days</b><small>Extra rest day</small></div><a class="btn btn-wa dwa" data-k="heli14" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2014-day%20Helicopter%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Ask dates</a></div></div>
+      <div class="dcol" data-t="jeep"><div class="dh"><i class="fas fa-car-side"></i><div><h3>4WD Jeep Yatra</h3><small>Starts with Lucknow pickup</small></div></div><span class="stat open">Enquiries open</span><div class="drow"><div><b>10 days</b><small>Quickest plan</small></div><a class="btn btn-wa dwa" data-k="jeep10" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2010-day%204WD%20Jeep%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Ask dates</a></div><div class="drow"><div><b>14 days</b><small>Extra rest day</small></div><a class="btn btn-wa dwa" data-k="jeep14" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2014-day%204WD%20Jeep%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Ask dates</a></div></div>
+      <div class="dcol" data-t="lhasa"><div class="dh"><i class="fas fa-gopuram"></i><div><h3>Kailash via Lhasa</h3><small>Starts at Lhasa airport</small></div></div><span class="stat open">Enquiries open</span><div class="drow"><div><b>12 days</b><small>Direct route</small></div><a class="btn btn-wa dwa" data-k="lhasa12" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2012-day%20tour%20via%20Lhasa.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Ask dates</a></div><div class="drow"><div><b>13 days</b><small>+ Everest Base Camp</small></div><a class="btn btn-wa dwa" data-k="lhasa13" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2013-day%20tour%20via%20Lhasa%20with%20North%20Everest%20Base%20Camp.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Ask dates</a></div></div>
     </div>
-    <div class="dcards">
-      <div class="dcard" data-t="tat"><div class="top"><div><h3>Overland via Tatopani</h3><small>16 days</small></div><span class="tag tag-gold">Enquiries open · border TBC</span></div><dl><div><dt>Starts</dt><dd>Kathmandu</dd></div><div><dt>2027 dates</dt><dd>On request</dd></div><div><dt>Price</dt><dd>On request</dd></div></dl><span class="fee">Per person, twin sharing · + China visa for non-Indian passports</span><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2016-day%20Overland%20via%20Tatopani%20tour%20from%20Kathmandu.%20My%20passport%20country%3A%20___%20%C2%B7%20Preferred%20month%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a></div>
-      <div class="dcard" data-t="heli"><div class="top"><div><h3>Helicopter from Lucknow</h3><small>10 days</small></div><span class="tag tag-green">Enquiries open</span></div><dl><div><dt>Starts</dt><dd>Lucknow pickup</dd></div><div><dt>2027 dates</dt><dd>On request</dd></div><div><dt>Price</dt><dd>On request</dd></div></dl><span class="fee">Per person, twin sharing · + visa fee where applicable</span><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2010-day%20Kailash%20Helicopter%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Preferred%20month%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a></div>
-      <div class="dcard" data-t="heli"><div class="top"><div><h3>Helicopter from Lucknow</h3><small>14 days · extra rest day</small></div><span class="tag tag-green">Enquiries open</span></div><dl><div><dt>Starts</dt><dd>Lucknow pickup</dd></div><div><dt>2027 dates</dt><dd>On request</dd></div><div><dt>Price</dt><dd>On request</dd></div></dl><span class="fee">Per person, twin sharing · + visa fee where applicable</span><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2014-day%20Kailash%20Helicopter%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Preferred%20month%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a></div>
-      <div class="dcard" data-t="jeep"><div class="top"><div><h3>4WD Jeep from Lucknow</h3><small>10 days</small></div><span class="tag tag-green">Enquiries open</span></div><dl><div><dt>Starts</dt><dd>Lucknow pickup</dd></div><div><dt>2027 dates</dt><dd>On request</dd></div><div><dt>Price</dt><dd>On request</dd></div></dl><span class="fee">Per person, twin sharing · + visa fee where applicable</span><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2010-day%20Kailash%204WD%20Jeep%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Preferred%20month%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a></div>
-      <div class="dcard" data-t="jeep"><div class="top"><div><h3>4WD Jeep from Lucknow</h3><small>14 days · extra rest day</small></div><span class="tag tag-green">Enquiries open</span></div><dl><div><dt>Starts</dt><dd>Lucknow pickup</dd></div><div><dt>2027 dates</dt><dd>On request</dd></div><div><dt>Price</dt><dd>On request</dd></div></dl><span class="fee">Per person, twin sharing · + visa fee where applicable</span><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2014-day%20Kailash%204WD%20Jeep%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Preferred%20month%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a></div>
-      <div class="dcard" data-t="lhasa"><div class="top"><div><h3>Kailash via Lhasa</h3><small>12 days</small></div><span class="tag tag-green">Enquiries open</span></div><dl><div><dt>Starts</dt><dd>Lhasa airport</dd></div><div><dt>2027 dates</dt><dd>On request</dd></div><div><dt>Price</dt><dd>On request</dd></div></dl><span class="fee">Per person, twin sharing · + Chinese visa (own country)</span><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2012-day%20Kailash%20tour%20via%20Lhasa.%20My%20passport%20country%3A%20___%20%C2%B7%20Preferred%20month%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a></div>
-      <div class="dcard" data-t="lhasa"><div class="top"><div><h3>Lhasa + North Everest BC</h3><small>13 days</small></div><span class="tag tag-green">Enquiries open</span></div><dl><div><dt>Starts</dt><dd>Lhasa airport</dd></div><div><dt>2027 dates</dt><dd>On request</dd></div><div><dt>Price</dt><dd>On request</dd></div></dl><span class="fee">Per person, twin sharing · + Chinese visa (own country)</span><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2013-day%20Kailash%20tour%20via%20Lhasa%20with%20North%20Everest%20Base%20Camp.%20My%20passport%20country%3A%20___%20%C2%B7%20Preferred%20month%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get Dates &amp; Quote</a></div>
-    </div>
-    <div class="dt-foot"><span><i class="fas fa-moon fm-i"></i>2027 batch dates are confirmed on request for every route, including <b>Full-Moon (Purnima) batches</b> · per person, twin sharing</span><a href="https://wa.me/9779714659001?text=Namaste%21%20I%20want%20a%20private%20group%20Kailash%20tour%20in%202027.%20Please%20share%20the%20options." style="color:var(--gold-d);font-weight:600"><i class="fas fa-users"></i> Private group (5+) on your own dates →</a></div>
+    <div class="dt-foot"><span><i class="fas fa-moon fm-i"></i>Full-moon dates are for 2027 (Nepal / Tibet time). Full-Moon batches are timed to reach Lake Mansarovar on that night · batch dates confirmed on request</span><a href="https://wa.me/9779714659001?text=Namaste%21%20I%20want%20a%20private%20group%20Kailash%20tour%20in%202027.%20Please%20share%20the%20options." style="color:var(--gold-d);font-weight:600"><i class="fas fa-users"></i> Private group (5+) on your own dates →</a></div>
     <div class="note route" id="route-update"><strong>Route update · 9 Dec 2026:</strong> Nepal's Tatopani and Rasuwagadhi (Kerung) crossings to Tibet have been closed since late August 2026, and no reopening date has been announced; China has said Tatopani will reopen soon. 2027 enquiries for the Tatopani overland tour are open, and we will confirm the border crossing for your batch before permit processing begins, explaining your options in writing if it changes. The Lucknow tours cross at Hilsa, and the Lhasa tours fly into Tibet.</div>
     <div class="note warn"><strong>Important:</strong> Don't book non-refundable flights until we confirm your Tibet permit. Rules can change at short notice — in 2025 all groups were denied Charan Sparsh (touching Kailash's base), so we do not promise it.</div>
   </div>
@@ -1182,15 +1245,40 @@ Typebot.initStandard({ typebot: 'kailash-trip-planner-tgbz5w3' })
 var WA='https://wa.me/9779714659001?text=';
 
 // Departure table filter (pills + package "Dates" buttons)
-var dtPills=document.getElementById('dtPills');
+// Route highlight in the dates section + itinerary sync
 function setTour(f){
-  dtPills.querySelectorAll('.pill').forEach(function(p){p.classList.toggle('on',p.dataset.f===f)});
-  document.querySelectorAll('.dcard').forEach(function(r){r.classList.toggle('hide',f!=='all'&&r.dataset.t!==f)});
+  document.querySelectorAll('.dcol').forEach(function(c){c.classList.toggle('on',c.dataset.t===f)});
 }
 var FIRST={tat:'tat',heli:'heli10',jeep:'jeep10',lhasa:'lhasa12'};
-dtPills.addEventListener('click',function(e){var p=e.target.closest('.pill');if(p){setTour(p.dataset.f);setItin(FIRST[p.dataset.f])}});
-document.addEventListener('click',function(e){var a=e.target.closest('[data-tour]');if(a){setTour(a.dataset.tour);setItin(FIRST[a.dataset.tour])}});
-setTour('tat');
+document.addEventListener('click',function(e){
+  var a=e.target.closest('[data-tour]');if(a){setTour(a.dataset.tour);setItin(FIRST[a.dataset.tour])}
+  var it=e.target.closest('[data-itin]');if(it){setItin(it.dataset.itin);setTour(it.dataset.itin.replace(/\d+$/,''))}
+});
+
+// Package cards: tour-length toggle swaps the note, WhatsApp, itinerary and PDF links
+var TV={"tat": {"note": "Two full rest days for gradual acclimatisation", "pdf": "pdf/kailash-16-days-overland-via-tatopani-2027.pdf", "wa": "https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2016-day%20Overland%20tour%20via%20Tatopani%20from%20Kathmandu.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___"}, "heli10": {"note": "Quickest plan · 9 nights", "pdf": "pdf/kailash-10-days-helicopter-from-lucknow-2027.pdf", "wa": "https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2010-day%20Helicopter%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___"}, "heli14": {"note": "Gentler plan · extra rest day in Simikot", "pdf": "pdf/kailash-14-days-helicopter-from-lucknow-2027.pdf", "wa": "https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2014-day%20Helicopter%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___"}, "jeep10": {"note": "Quickest plan · 9 nights", "pdf": "pdf/kailash-10-days-jeep-from-lucknow-2027.pdf", "wa": "https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2010-day%204WD%20Jeep%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___"}, "jeep14": {"note": "Gentler plan · extra rest day in Simikot", "pdf": "pdf/kailash-14-days-jeep-from-lucknow-2027.pdf", "wa": "https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2014-day%204WD%20Jeep%20tour%20from%20Lucknow.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___"}, "lhasa12": {"note": "Direct via Shigatse and Saga", "pdf": "pdf/kailash-12-days-via-lhasa-2027.pdf", "wa": "https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2012-day%20tour%20via%20Lhasa.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___"}, "lhasa13": {"note": "Adds Tingri and North Everest Base Camp", "pdf": "pdf/kailash-13-days-via-lhasa-everest-base-camp-2027.pdf", "wa": "https://wa.me/9779714659001?text=Namaste%21%20Please%20send%202027%20dates%20and%20a%20full%20itemized%20quote%20for%20the%2013-day%20tour%20via%20Lhasa%20with%20North%20Everest%20Base%20Camp.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___"}};
+document.querySelectorAll('.pkg .seg button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var c=b.closest('.pkg'),v=TV[b.dataset.v];
+    c.querySelectorAll('.seg button').forEach(function(x){x.classList.toggle('on',x===b)});
+    c.querySelector('.vnote').textContent=v.note;
+    c.querySelector('.wa-link').href=v.wa;
+    c.querySelector('.pdf-link').href=v.pdf;
+    c.querySelector('.itin-link').dataset.itin=b.dataset.v;
+  });
+});
+
+// Month picker → adds the month (and full-moon date) to every "Ask dates" message
+var TN={"tat": "16-day Overland tour via Tatopani from Kathmandu", "heli10": "10-day Helicopter tour from Lucknow", "heli14": "14-day Helicopter tour from Lucknow", "jeep10": "10-day 4WD Jeep tour from Lucknow", "jeep14": "14-day 4WD Jeep tour from Lucknow", "lhasa12": "12-day tour via Lhasa", "lhasa13": "13-day tour via Lhasa with North Everest Base Camp"};
+document.getElementById('monthPick').addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b)return;
+  this.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+  var m=b.dataset.m,fm=b.dataset.fm;
+  document.querySelectorAll('.dwa').forEach(function(a){
+    var t='Namaste! Please send 2027 dates and a full itemized quote for the '+TN[a.dataset.k]+(m?' in '+m+(fm?' (full moon '+fm+')':''):'')+'. My passport country: ___ · Pilgrims: ___';
+    a.href=WA+encodeURIComponent(t);
+  });
+});
 
 // Hide time-limited offers after their expiry date (Nepal time)
 document.querySelectorAll('[data-expires]').forEach(function(el){if(new Date()>=new Date(el.dataset.expires+'T00:00:00+05:45'))el.remove()});
