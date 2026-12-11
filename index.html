@@ -412,7 +412,6 @@ footer a:hover{color:var(--gold)}
 .contact-cards button i{font-size:24px;color:var(--gold);width:28px;text-align:center}
 .contact-cards button b{display:block;font-size:15px}
 .contact-cards button small{color:rgba(255,255,255,.7);font-size:13px}
-@media(max-width:1024px){.hero-routes{display:none}}
 @media(max-width:640px){.dcards{grid-template-columns:1fr}.dcard dl{grid-template-columns:1fr 1fr}.qform{padding:22px 18px}.qform .row2{grid-template-columns:1fr;gap:0}.wa-float{display:none!important}.hero .route-note{margin:16px 0}}
 </style>
 </head>
@@ -450,16 +449,9 @@ footer a:hover{color:var(--gold)}
       <div class="ebo" data-expires="2026-12-16"><span class="ic"><i class="fas fa-gift"></i></span><div><small>Early Registration Offer · valid till Dec 15, 2026</small><b>Reserve with a USD 250 deposit</b><span class="sub">Paid only after you accept your written quote · locks your quoted 2027 price</span></div><a class="btn btn-gold" href="https://wa.me/9779714659001?text=Namaste%21%20I%20want%20to%20claim%20the%20Early%20Booking%20Offer%20for%20Kailash%20Yatra%202027.%20Please%20send%20me%20a%20full%20itemized%20quote%20first."><i class="fas fa-bolt"></i> Claim offer</a></div>
     </div>
 
-    <div class="hero-card hero-routes">
-      <h3>2027 routes at a glance</h3>
-      <a class="hr-row" href="#packages" data-pick="tat"><i class="fas fa-bus"></i><div><b>Overland via Tatopani</b><small>16 days · from Kathmandu</small></div><span class="tag tag-gold">Border TBC</span></a>
-      <a class="hr-row" href="#packages" data-pick="heli"><i class="fas fa-helicopter"></i><div><b>Helicopter</b><small>10 or 14 days · from Lucknow</small></div><span class="tag tag-green">Enquiries open</span></a>
-      <a class="hr-row" href="#packages" data-pick="jeep"><i class="fas fa-car-side"></i><div><b>4WD Jeep</b><small>10 or 14 days · from Lucknow</small></div><span class="tag tag-green">Enquiries open</span></a>
-      <a class="hr-row" href="#packages" data-pick="lhasa"><i class="fas fa-gopuram"></i><div><b>Via Lhasa</b><small>12 or 13 days · from Lhasa</small></div><span class="tag tag-green">Enquiries open</span></a>
-      <div class="hr-quote"><b>Your WhatsApp quote includes</b>
-        <ul><li><i class="fas fa-check"></i>Dates for your preferred month</li><li><i class="fas fa-check"></i>Passport &amp; visa requirements</li><li><i class="fas fa-check"></i>Itemized price &amp; what's not included</li><li><i class="fas fa-check"></i>Deposit &amp; cancellation terms</li></ul>
-        <button class="hr-chat" type="button" data-chat><i class="far fa-comments"></i> Prefer chat? Ask our Yatra assistant</button>
-      </div>
+    <div class="hero-card hero-bot" id="heroBot">
+      <div class="bot-head"><span class="av"><i class="fas fa-om"></i></span><div><b>Plan your Yatra — chat with an expert</b><small><span class="live"></span>Online now · replies in minutes</small></div></div>
+      <div class="bot-frame"><typebot-standard style="width:100%;height:100%"></typebot-standard></div>
     </div>
   </div>
 </section>
@@ -1104,7 +1096,7 @@ footer a:hover{color:var(--gold)}
       <div class="contact-cards">
         <a href="https://wa.me/9779714659001?text=Namaste%21%20I%27m%20interested%20in%20the%20Kailash%20Mansarovar%20Yatra%202027.%20Could%20you%20please%20share%20the%20packages%2C%20departure%20dates%20and%20pricing%3F"><i class="fab fa-whatsapp"></i><div><b>Chat on WhatsApp</b><small>+977 9714659001</small></div></a>
         <a href="tel:+9779714659001"><i class="fas fa-phone-alt"></i><div><b>Call us</b><small>+977 9714659001</small></div></a>
-        <button type="button" data-chat><i class="far fa-comments"></i><div><b>Ask our Yatra assistant</b><small>Quick answers in a chat window</small></div></button>
+        <button type="button" data-chat><i class="far fa-comments"></i><div><b>Chat with our Yatra assistant</b><small>Plan your Yatra in the chat at the top of the page</small></div></button>
       </div>
     </div>
 
@@ -1181,6 +1173,11 @@ footer a:hover{color:var(--gold)}
 <div class="stickybar"><div><b>Kailash Yatra 2027</b> <small>Get dates &amp; a full quote</small></div><a class="btn btn-wa" href="https://wa.me/9779714659001?text=Namaste%21%20I%27m%20interested%20in%20the%20Kailash%20Mansarovar%20Yatra%202027.%20Could%20you%20please%20share%20the%20packages%2C%20departure%20dates%20and%20pricing%3F"><i class="fab fa-whatsapp"></i> WhatsApp</a></div>
 
 
+<script type="module">
+import Typebot from 'https://cdn.jsdelivr.net/npm/@typebot.io/js@0.10.11/dist/web.js'
+Typebot.initStandard({ typebot: 'kailash-trip-planner-tgbz5w3' })
+</script>
+
 <script>
 var WA='https://wa.me/9779714659001?text=';
 
@@ -1252,13 +1249,10 @@ document.getElementById('quoteForm').addEventListener('submit',function(e){
   window.open(WA+encodeURIComponent(t),'_blank','noopener');
 });
 
-// Typebot assistant — loaded only when someone asks for it
-var tbReady=null;
+// "Ask our Yatra assistant" buttons jump to the embedded chat in the hero
 document.addEventListener('click',function(e){
   var b=e.target.closest('[data-chat]');if(!b)return;
-  e.preventDefault();
-  if(!tbReady)tbReady=import('https://cdn.jsdelivr.net/npm/@typebot.io/js@0.10.11/dist/web.js').then(function(m){m.default.initPopup({typebot:'kailash-trip-planner-tgbz5w3'});return m.default});
-  tbReady.then(function(T){setTimeout(function(){T.open()},50)});
+  e.preventDefault();document.getElementById('heroBot').scrollIntoView({behavior:'smooth',block:'center'});
 });
 
 // Hero route-card shortcut → highlight package
