@@ -594,6 +594,26 @@ footer a:hover{color:var(--gold)}
 .hero-route:hover .hrt-cta i{transform:translateX(3px)}
 @media(prefers-reduced-motion:reduce){.hrt-badge .dot{animation:none}}
 @media(max-width:640px){.hero-route{margin:16px 0;padding:11px 13px}.hrt-path{font-size:13px;flex-basis:100%}}
+
+.td-custom{grid-column:span 1;display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-radius:12px;border:2px dashed var(--gold);
+  background:linear-gradient(135deg,#fffaf0,#fff3d6);color:var(--navy);transition:.2s;position:relative}
+.td-custom:hover{border-style:solid;box-shadow:0 10px 24px rgba(212,175,55,.25);transform:translateY(-2px)}
+.tc-ic{width:34px;height:34px;border-radius:10px;background:var(--gold);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:15px;margin-bottom:4px}
+.tc-t{font-family:'Playfair Display',serif;font-size:17px;font-weight:700}
+.tc-s{font-size:12px;color:var(--ink-2);line-height:1.4}
+.tc-cta{font-size:12.5px;font-weight:700;color:var(--gold-d);margin-top:auto;padding-top:4px}
+.tc-cta i{font-size:10px;margin-left:3px;transition:.2s}
+.td-custom:hover .tc-cta i{transform:translateX(3px)}
+.td-band{display:flex;align-items:center;gap:16px;margin-top:18px;padding:16px 18px;border-radius:14px;
+  background:linear-gradient(135deg,var(--navy),#3a5068);color:#fff;box-shadow:0 12px 30px rgba(44,62,80,.25);transition:.2s}
+.td-band:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(44,62,80,.32)}
+.tb-ic{width:46px;height:46px;border-radius:12px;background:rgba(212,175,55,.18);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.tb-txt{flex:1;min-width:0}
+.tb-txt b{display:block;font-size:16px;line-height:1.35}
+.tb-txt small{display:block;font-size:13px;color:rgba(255,255,255,.8);margin-top:2px}
+.tb-btn{padding:11px 20px;font-size:14px;flex-shrink:0}
+.tb-btn i{font-size:12px}
+@media(max-width:640px){.td-custom{grid-column:1/-1}.td-band{flex-wrap:wrap;padding:14px}.tb-btn{width:100%;justify-content:center}}
 </style>
 </head>
 <body>
@@ -764,6 +784,7 @@ footer a:hover{color:var(--gold)}
         <span class="td-price" id="tdPrice"><b>USD 2,500</b><small>per person · twin sharing</small></span><span class="stat open" id="tdStat">Route open</span>
       </div>
       <div class="td-grid">
+        <a class="td-custom" href="#custom" data-custom><span class="tc-ic"><i class="fas fa-calendar-plus"></i></span><span class="tc-t">Your own date</span><span class="tc-s">Custom or private Yatra · any date May–Sep · your route &amp; extras</span><span class="tc-cta">Design my Yatra <i class="fas fa-arrow-right"></i></span></a>
         <a class="td" data-k="tat" data-m="May 2027" href="https://wa.me/9779714659001?text=Namaste%21%20I%20would%20like%20to%20reserve%20the%2013-day%20Overland%20via%20Tatopani%20tour%2C%20arriving%20in%20Kathmandu%20on%20Sat%2001%20May%202027%20and%20departing%20Thu%2013%20May%202027.%20Please%20send%20the%20full%20itemized%20quote.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><span class="td-d">1 May <i class="fas fa-arrow-right"></i> 13 May</span><span class="td-s">Arrive Sat · 13 days</span><span class="td-cta"><i class="fab fa-whatsapp"></i> Reserve this date</span></a>
         <a class="td" data-k="tat" data-m="May 2027" href="https://wa.me/9779714659001?text=Namaste%21%20I%20would%20like%20to%20reserve%20the%2013-day%20Overland%20via%20Tatopani%20tour%2C%20arriving%20in%20Kathmandu%20on%20Mon%2010%20May%202027%20and%20departing%20Sat%2022%20May%202027.%20Please%20send%20the%20full%20itemized%20quote.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><span class="td-d">10 May <i class="fas fa-arrow-right"></i> 22 May</span><span class="td-s">Arrive Mon · 13 days</span><span class="td-cta"><i class="fab fa-whatsapp"></i> Reserve this date</span></a>
         <a class="td fm" data-k="tat" data-m="May 2027" href="https://wa.me/9779714659001?text=Namaste%21%20I%20would%20like%20to%20reserve%20the%2013-day%20Overland%20via%20Tatopani%20tour%2C%20arriving%20in%20Kathmandu%20on%20Sat%2015%20May%202027%20and%20departing%20Thu%2027%20May%202027%20%28Full%20Moon%20batch%29.%20Please%20send%20the%20full%20itemized%20quote.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener"><span class="td-d">15 May <i class="fas fa-arrow-right"></i> 27 May</span><span class="td-s">Arrive Sat · 13 days</span><span class="td-fm"><i class="fas fa-moon"></i> Full moon at Mansarovar · 20 May</span><span class="td-cta"><i class="fab fa-whatsapp"></i> Reserve this date</span></a>
@@ -905,7 +926,7 @@ footer a:hover{color:var(--gold)}
         <a class="td" data-k="lhasa13" data-m="September 2027" href="https://wa.me/9779714659001?text=Namaste%21%20I%20would%20like%20to%20reserve%20the%2013-day%20tour%20via%20Lhasa%20with%20North%20Everest%20Base%20Camp%2C%20arriving%20in%20Lhasa%20on%20Wed%2022%20Sep%202027%20and%20ending%20Mon%2004%20Oct%202027.%20Please%20send%20the%20full%20itemized%20quote.%20My%20passport%20country%3A%20___%20%C2%B7%20Pilgrims%3A%20___" target="_blank" rel="noopener" hidden><span class="td-d">22 Sep <i class="fas fa-arrow-right"></i> 4 Oct</span><span class="td-s">Arrive Wed · 13 days</span><span class="td-cta"><i class="fab fa-whatsapp"></i> Reserve this date</span></a>
       </div>
       <p class="td-empty" hidden>No departures listed for this month on this tour.</p>
-      <a class="td-ask" id="tdAsk" href="#custom"><i class="fas fa-magic"></i> Need a different date or your own itinerary? Design a custom Yatra →</a>
+      <a class="td-band" id="tdAsk" href="#custom" data-custom><span class="tb-ic"><i class="fas fa-magic"></i></span><span class="tb-txt"><b>Need a different date or your own itinerary?</b><small>Tell us your dates, route and extras — we design a custom or private Yatra and send it to you on WhatsApp.</small></span><span class="btn btn-gold tb-btn">Design my Yatra <i class="fas fa-arrow-right"></i></span></a>
     </div>
     <div class="custom" id="custom">
       <div class="cu-l">
@@ -1687,10 +1708,10 @@ document.querySelectorAll('.expand-all').forEach(function(btn){
 });
 
 // Custom Yatra planner → WhatsApp
-document.getElementById('tdAsk').addEventListener('click',function(){
+document.querySelectorAll('[data-custom]').forEach(function(el){el.addEventListener('click',function(){
   var g=curTour.replace(/\d+$/,''),sel=document.querySelector('#customForm [name=route]');
   [].forEach.call(sel.options,function(o){if(o.dataset.t===g)sel.value=o.value});
-});
+})});
 document.getElementById('customForm').addEventListener('submit',function(e){
   e.preventDefault();var f=e.target;
   var d=f.date.value?new Date(f.date.value+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'}):'Flexible';
